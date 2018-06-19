@@ -1,0 +1,1 @@
+Förberedelser innan start. 
