@@ -1,1 +1,1 @@
-Welcome to the meta wiki!
+Welcome to the LAN1 wiki!
