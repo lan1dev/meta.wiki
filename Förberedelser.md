@@ -1,6 +1,6 @@
 Förberedelser innan start.
 
-# Tutorials and dokumentationer
+# Tutorials och dokumentationer
 
 ## Ny på Frontend?
 
