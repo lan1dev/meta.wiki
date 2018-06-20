@@ -61,3 +61,7 @@ Vi använder docker för lokal utvecklingsmiljö samt produktion- och staging- m
 [Docker för Windows 10](https://docs.docker.com/docker-for-windows/install/)
 
 [Docker för Windows 7](https://docs.docker.com/toolbox/toolbox_install_windows/)
+
+## NodeJS
+
+NodeJS/NPM används för hela projektet. Installera [NodeJS](https://nodejs.org/en/download/)
