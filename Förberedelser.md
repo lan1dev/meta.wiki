@@ -18,6 +18,10 @@ Förberedelser innan start.
 
 [RESTful API med NodeJS på 10 minuter](https://www.codementor.io/olatundegaruba/nodejs-restful-apis-in-10-minutes-q0sgsfhbd)
 
+## Ny på Testning?
+
+[Testa React Komponenter På Rätt Sätt](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
+
 # Installation
 
 ## Editor
@@ -64,4 +68,12 @@ Vi använder docker för lokal utvecklingsmiljö samt produktion- och staging- m
 
 ## NodeJS
 
-NodeJS/NPM används för hela projektet. Installera [NodeJS](https://nodejs.org/en/download/)
+NodeJS/NPM används för hela projektet. Installera [NodeJS](https://nodejs.org/en/download/) om du inte redan har det installerat.
+
+## DevTools
+
+React & Redux DevTools är två extensions till Chrome som kan vara väldigt användbara vid felsökning av komponenter och state.
+
+[React DevTools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
+
+[Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd)
