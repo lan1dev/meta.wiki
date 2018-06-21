@@ -10,7 +10,7 @@ Förberedelser innan start.
 
 [CodeCademy - Learn ReactJS Part 2](https://www.codecademy.com/learn/react-102)
 
-[Styled Components Dokumentering](https://www.styled-components.com/docs/basics)
+[Styled Components Dokumentation](https://www.styled-components.com/docs/basics)
 
 ## Ny på Backend?
 
