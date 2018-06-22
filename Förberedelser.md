@@ -22,6 +22,8 @@ Förberedelser innan start.
 
 [Testa React Komponenter På Rätt Sätt](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
 
+[Snapshot tester](https://semaphoreci.com/community/tutorials/snapshot-testing-react-components-with-jest)
+
 # Installation
 
 ## Editor
