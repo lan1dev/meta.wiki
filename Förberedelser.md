@@ -46,6 +46,10 @@ Förberedelser innan start.
 
 [Redux Testing](https://redux.js.org/recipes/writing-tests)
 
+## General
+
+[Att skriva bra commit messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+
 # Installation
 
 ## Editor
