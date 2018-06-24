@@ -24,6 +24,8 @@ Förberedelser innan start.
 
 [Learn Redux by Dan Abramov (Creator of Redux)](https://egghead.io/courses/getting-started-with-redux)
 
+[Redux Selectors](https://hackernoon.com/selectors-in-redux-are-a-must-d6b0637c79b7)
+
 ## Ny på Backend?
 
 [Snabbstart RESTful API design med NodeJS](https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09)
