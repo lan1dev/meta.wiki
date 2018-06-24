@@ -44,6 +44,8 @@ Förberedelser innan start.
 
 [Snapshot tester](https://semaphoreci.com/community/tutorials/snapshot-testing-react-components-with-jest)
 
+[Redux Testing](https://redux.js.org/recipes/writing-tests)
+
 # Installation
 
 ## Editor
