@@ -12,6 +12,14 @@ Förberedelser innan start.
 
 [Styled Components Dokumentation](https://www.styled-components.com/docs/basics)
 
+[Redux Naming Convention](https://decembersoft.com/posts/a-simple-naming-convention-for-action-creators-in-redux-js/)
+
+[Redux Container Pattern](http://www.thegreatcodeadventure.com/the-react-plus-redux-container-pattern/)
+
+[Redux Re-Ducks](https://github.com/alexnm/re-ducks)
+
+[Redux Re-Ducks examples](https://github.com/jthegedus/re-ducks-examples)
+
 ## Ny på Backend?
 
 [Snabbstart RESTful API design med NodeJS](https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09)
