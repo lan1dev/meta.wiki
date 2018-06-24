@@ -20,6 +20,10 @@ Förberedelser innan start.
 
 [Redux Re-Ducks examples](https://github.com/jthegedus/re-ducks-examples)
 
+[Learn Redux by Wes Bos](https://learnredux.com/)
+
+[Learn Redux by Dan Abramov (Creator of Redux)](https://egghead.io/courses/getting-started-with-redux)
+
 ## Ny på Backend?
 
 [Snabbstart RESTful API design med NodeJS](https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09)
