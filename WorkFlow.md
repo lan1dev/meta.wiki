@@ -58,11 +58,11 @@ När implementationen är klar, skriv då tester och sikta ca. 80% test coverage
 
 Issues kan (om man vill) stängas via commits `git commit -m "Implement Login (close #1)"` där "close #1" talar om för GitHub att issue #1 ska stängas.
 
+![closeissue](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/closeissue.png 'closeissue')
+
 Har man redan gjort sin sista commit och i efterhand insett att man borde ha stängt issue så kan man ändra den senaste commiten man skrev genom: `git commit --amend`
 
 Att stänga issues via commits är att rekommendera, då det gör det enkelt att i efterhand spåra vilka kodförändringar som är relaterade till ett specifikt issue.
-
-![closeissue](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/closeissue.png 'closeissue')
 
 ### Hämta eventuella förändringar
 
