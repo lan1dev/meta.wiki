@@ -26,6 +26,12 @@ Förberedelser innan start.
 
 [Redux Selectors](https://hackernoon.com/selectors-in-redux-are-a-must-d6b0637c79b7)
 
+[Playground för React + CSS](https://github.com/lan1dev/Playground-React-CSS)
+
+[Playground för React + Styled Components](https://github.com/lan1dev/Playground-React-Styled-Components)
+
+[Playground för React + Redux](https://github.com/lan1dev/Playground-React-Redux)
+
 ## Ny på Backend?
 
 [Snabbstart RESTful API design med NodeJS](https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09)
