@@ -37,6 +37,7 @@ Skapa en egen feature branch för det du tänkt arbeta med t.ex. `git checkout -
 Arbeta med implementeringen och lägg kontunerligt in förändringar i git.
 
 * Visa vilka filer som förändrats: `git status`
+* Visa förändringar i en fil: `git diff enExempelFil.js`
 * Lägg till en specifik fil för nästa commit: `git add enExempelFil.js`
 * Lägg till alla förändringar i nästa commit: `git add .`
 * Tala om vad förändringarna gör: `git commit -m "Add login functionality"`
