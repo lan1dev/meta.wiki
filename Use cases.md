@@ -370,3 +370,128 @@
 |Flow of Events| 1. Admin starts QR Scanner <br> 2. Admin hold the phones camera over a QR code <br> 3. System gets and displays Ticket associated with the QR code|
 |Alternative Flow|-|
 |Post condition| Ticket Displayed|
+
+
+## #37 Change Logo image
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the Analytics page in Admin Dashboard|
+|Flow of Events| 1. System gets analytics data and displays it|
+|Alternative Flow||
+|Post condition| Analytics data is displayed|
+
+
+## #38 Create Feedback Forms
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the Feedback page in Admin Dashboard|
+|Flow of Events| 1. Admin fills in questions in the forms <br> 2 Admin whishes to add more questions and clicks "Add question"-button <br> 3. System saves the questions in the database <br> 4. When a LAN is over the System sends out email with link to question forms to all who attended a LAN|
+|Alternative Flow||
+|Post condition| Feedback forms are created|
+
+
+## #39 Create Ticket
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the Ticket page in Admin Dashboard|
+|Flow of Events| 1. Admin clicks on Create News ticket <br> 2. Admins fills in a name and a price <br> 3. Admin clicks save button<br> 4. System stores the ticket in the database|
+|Alternative Flow||
+|Post condition| Ticket is created|
+
+## #40 Edit Ticket
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the Ticket page in Admin Dashboard|
+|Flow of Events| 1. Admin clicks on the edit button for a specific Ticket <br> 2. Admins makes some updates to the Ticket <br> 3. Admin clicks save<br> 4. System updates the Ticket in the database|
+|Alternative Flow|-|
+|Post condition| Ticket is updated|
+
+## #41 Delete Ticket
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the News page in Admin Dashboard|
+|Flow of Events| 1. Admin clicks on the delete button for a specific Ticket <br> 2. A popup is shown asking for confirmation <br> 3. Admin clicks yes<br> 4. System removes the Ticket from the database|
+|Alternative Flow|3a. Admin clicks no<br> 4a. Action is aborted|
+|Post condition| Ticket is deleted|
+
+
+## #42 Create LAN Rules
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the LAN Rules page in Admin Dashboard|
+|Flow of Events| 1. Admin clicks on Create LAN Rules button <br> 2. Admins fills in a name and some content <br> 3. Admin clicks save button<br> 4. System stores the LAN Rules in the database|
+|Alternative Flow||
+|Post condition| LAN Rules is created|
+
+## #43 Edit LAN Rules
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the LAN Rules page in Admin Dashboard|
+|Flow of Events| 1. Admin clicks on the edit button for a specific LAN Rules <br> 2. Admins makes some updates to the LAN Rules <br> 3. Admin clicks save<br> 4. System updates the LAN Rules in the database|
+|Alternative Flow|-|
+|Post condition| LAN Rules is updated|
+
+## #44 Delete LAN Rules
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the LAN Rules page in Admin Dashboard|
+|Flow of Events| 1. Admin clicks on the delete button for a specific LAN Rules <br> 2. A popup is shown asking for confirmation <br> 3. Admin clicks yes<br> 4. System removes the LAN Rules from the database|
+|Alternative Flow|3a. Admin clicks no<br> 4a. Action is aborted|
+|Post condition| LAN Rules is deleted|
+
+
+## #45 Search for user
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the User page in Admin Dashboard|
+|Flow of Events| 1. Admin fills in a name, email or social security number to search for <br> 2. System gets matching users <br> 3. System displays all the users found|
+|Alternative Flow|2a. System can't find a match<br> 3a. System displays "No users found"-message|
+|Post condition| Show search result|
+
+## #46 Ban user
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on a specific User page|
+|Flow of Events| 1. Admin clicks on ban-button <br> 2. System disables the account <br> 3. System bans the users ip-adress <br> 4. Regular User tries to login from another ip adress <br> 5. System bans that ip-adress as well|
+|Alternative Flow|-|
+|Post condition| User is banned|
+
+## #47 Make user admin
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on a specific User page|
+|Flow of Events| 1. Admin clicks on "make admin"-button <br> 2. System gives the account admin privileges |
+|Alternative Flow|-|
+|Post condition| Regular User is now Admin|
+
+## #48 Remove User
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on a specific User page|
+|Flow of Events| 1. Admin clicks on "remove"-button <br> 2. System removes the user from the database |
+|Alternative Flow|-|
+|Post condition| Regular user is now removed|

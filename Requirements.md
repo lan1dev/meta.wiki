@@ -224,9 +224,9 @@ Table layout for bookings similar to:
 |  13.1 | Option to export all data stored about the Registered User | VERY HIGH  |#60|#34|
 |  13.2 | Register users can add profile picture | LOW  |#60|#35|
 |  13.3 | Gamification, gain rank the more LAN-events you attend | LOW  |#60|-|
-|  13.4 | Contains a guest books which other users can write in | VERY LOW  |#60|
-|  13.5 | Contains a bio where users can write something short about themself | VERY LOW  |#60|
-|  13.6 | Search function which allows you to find other users | VERY LOW  |#60|
+|  13.4 | Contains a guest books which other users can write in | VERY LOW  |#60|-|
+|  13.5 | Contains a bio where users can write something short about themself | VERY LOW  |#60|-|
+|  13.6 | Search function which allows you to find other users | VERY LOW  |#60|-|
 |  13.7 | Settings which allows the user to set which information should be publicly available | VERY LOW  |-|
 
 ### 14 Admin Dashboard - QR Scanner
@@ -239,10 +239,10 @@ Table layout for bookings similar to:
 
 | #  | Description  | Prio  |Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  15.1 | Admins can search for Registered Users in the system and see their information| HIGH  |#46, #47||
-|  15.2 | Admin can ban Registered Users| MEDIUM  |#47||
-|  15.3 | Admins can assign other Registered Users to become admin| HIGH  |#47||
-|  15.4 | Admins can remove Registered Users| HIGH  |#47||
+|  15.1 | Admins can search for Registered Users in the system and see their information| HIGH  |#46, #47|#45|
+|  15.2 | Admin can ban Registered Users| MEDIUM  |#47|#46|
+|  15.3 | Admins can assign other Registered Users to become admin| HIGH  |#47|#47|
+|  15.4 | Admins can remove Registered Users| HIGH  |#47|#48|
 
 ### 16 Admin Dashboard - Invoices and Receipts
 
@@ -254,17 +254,17 @@ Table layout for bookings similar to:
 
 | #  | Description|Prio|Mocups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  17.1 | Admins can create new rules for LAN-event | VERY HIGH  |#38, #40||
-|  17.2 | Admins can edit rules for LAN event | VERY HIGH  |#41||
-|  17.3 | Admins can delete rules for LAN event | VERY HIGH  |#39||
+|  17.1 | Admins can create new rules for LAN-event | VERY HIGH  |#38, #40|#42|
+|  17.2 | Admins can edit rules for LAN event | VERY HIGH  |#41|#43|
+|  17.3 | Admins can delete rules for LAN event | VERY HIGH  |#39|#44|
 
 ### 18 Ticket types
 
 | #  | Description|Prio|Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  18.1 | Admins can create new ticket types | LOW  |#42, #44||
-|  18.2 | Admins can edit ticket types | LOW  |#45||
-|  18.3 | Admins can delete ticker types | LOW  |#43||
+|  18.1 | Admins can create new ticket types | LOW  |#42, #44|#39|
+|  18.2 | Admins can edit ticket types | LOW  |#45|#40|
+|  18.3 | Admins can delete ticker types | LOW  |#43|#41|
 
 ### 19 Other Functional Requirements
 
@@ -279,8 +279,8 @@ Table layout for bookings similar to:
 
 | #  | Description  | Prio  |Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  20.1 | Admins should be able to create forms for feedback  |  LOW |#59||
-|  20.2 | Forms should be automatically sent out to everyone who was at a LAN-event when it's over  |  MEDIUM |#59||
+|  20.1 | Admins should be able to create forms for feedback  |  LOW |#59|#38|
+|  20.2 | Forms should be automatically sent out to everyone who was at a LAN-event when it's over  |  MEDIUM |#59|-|
 
 ### 21 Contact Page
 
@@ -294,7 +294,7 @@ Table layout for bookings similar to:
 
 | #  | Description  | Prio  |Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  22.1 | Possibility to see where registered users come from (QR-code/Discord/Facebook etc)  |  VERY LOW |#58||
+|  22.1 | Possibility to see where registered users come from (QR-code/Discord/Facebook etc)  |  VERY LOW |#58|#37|
 
 ## Non-functional requirements
 
