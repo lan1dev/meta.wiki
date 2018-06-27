@@ -11,3 +11,5 @@ Welcome to the LAN1 wiki!
 [Requirements](https://github.com/lan1dev/meta/wiki/Requirements)
 
 [Use Cases](https://github.com/lan1dev/meta/wiki/Use-cases)
+
+[Mockups](https://github.com/lan1dev/meta/wiki/Mockups)
