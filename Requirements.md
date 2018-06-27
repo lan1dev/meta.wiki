@@ -166,8 +166,8 @@ Table layout for bookings similar to:
 [Netsplit](https://netsplit.se/platser/plats/15)
 
 
-| #  | Description  | Prio  |Mockups|Fullfilled|
-|---|---|---|---|---|
+| #  | Description  | Prio  |Mockups|UC|Fullfilled|
+|---|---|---|---|---|---|
 |  8.5.1 | Registered User can choose place at the tables  |  VERY HIGH  |#31|#26|
 |  8.5.2 | Registered Users can hover over a place at the table and see who booked it  | VERY HIGH  |#31|#26|
 
