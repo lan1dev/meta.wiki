@@ -122,7 +122,7 @@
 
 ## #27 Booking - Rules and agreements
 
-![](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/mockups/%2327%20Booking%20-%20Rules%20and%20agreements.png
+![](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/mockups/%2327%20Booking%20-%20Rules%20and%20agreements.png)
 
 ## #28 Booking - Rules and agreements Show rules
 
@@ -304,6 +304,6 @@
 
 ![](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/mockups/%2371%20Tournament%20page.png)
 
-## #72 LAN page 
+## #72 LAN page
 
 ![](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/mockups/%2372%20LAN%20page%20.png)
