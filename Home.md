@@ -9,3 +9,5 @@ Welcome to the LAN1 wiki!
 [Sprints](https://github.com/lan1dev/meta/wiki/Sprints)
 
 [Requirements](https://github.com/lan1dev/meta/wiki/Requirements)
+
+[Use Cases](https://github.com/lan1dev/meta/wiki/Use Cases)
