@@ -339,7 +339,7 @@ Should be similar to [Dreamhack summer](https://dreamhack.com/summer) or [Birdie
 |  24.16 | Homepage should contain News section   |  HIGH |#69|-|
 |  24.17 | Homepage should contain News page   |  HIGH |#70|-|
 |  24.18 | Homepage should contain Tournament page   |  HIGH |#71|-|
-|  24.19 | Homepage should contain Tournament page   |  HIGH |#72|-|
+|  24.19 | Homepage should contain LAN page   |  HIGH |#72|-|
 
 ### 25 Layout
 
