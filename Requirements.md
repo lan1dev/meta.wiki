@@ -197,8 +197,8 @@ Table layout for bookings similar to:
 
 ### 10 Sponsors
 
-| #  | Description  | Prio  |Mockups|Fullfilled|
-|---|---|---|---|---|
+| #  | Description  | Prio  |Mockups|UC|Fullfilled|
+|---|---|---|---|---|---|
 |  10.1 | Admins can add sponsors |  LOW |#33, #34|#24|
 |  10.2 | Admins can remove sponsors  |  LOW |#33|#25|
 
