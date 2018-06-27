@@ -7,3 +7,5 @@ Welcome to the LAN1 wiki!
 [WorkFlow](https://github.com/lan1dev/meta/wiki/WorkFlow)
 
 [Sprints](https://github.com/lan1dev/meta/wiki/Sprints)
+
+[Requirements](https://github.com/lan1dev/meta/wiki/Requirements)
