@@ -27,15 +27,15 @@
 
 | #  | Description  | Prio  |Fullfilled|
 |---|---|---|---|
-|  1.1 | Responsive down to Iphone 5  |  VERY HIGH  ||
-|  1.2 |   Tested in Chrome 69|  VERY HIGH ||
-|  1.3 |   Tested in Chrome 68|  VERY HIGH ||
-|  1.4 |   Tested in Chrome 67|  VERY HIGH |
-|  1.5 |  Tested in FireFox 60|  VERY HIGH |
-|  1.6 |  Tested in FireFox 61|  VERY HIGH |
-|  1.7 |  Tested in FireFox 62|  VERY HIGH |
-|  1.8 |  Tested in Safari 11.1|  VERY HIGH |
-|  1.9 |  Tested in Safari 12| VERY HIGH  |
+|  1.1 | Responsive down to Iphone 5  |  HIGH  ||
+|  1.2 |   Tested in Chrome 69|  HIGH ||
+|  1.3 |   Tested in Chrome 68|  HIGH ||
+|  1.4 |   Tested in Chrome 67|  HIGH |
+|  1.5 |  Tested in FireFox 60|  HIGH |
+|  1.6 |  Tested in FireFox 61|  HIGH |
+|  1.7 |  Tested in FireFox 62|  HIGH |
+|  1.8 |  Tested in Safari 11.1| HIGH |
+|  1.9 |  Tested in Safari 12| HIGH  |
 
 ## Functionality Requirements
 
