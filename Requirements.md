@@ -97,11 +97,11 @@ In order to customize table layout for bookings similar to:
 |  6.1 | Admin can create new tournaments | HIGH  |#15, #17, #18|#17|
 |  6.2 | Admin can edit tournaments| MEDIUM  |#18|#19|
 |  6.3 | Admins can cancel tournaments| MEIUM  |#16|#18|
-|  6.4 | Registered Users should be notified when a tournaments has been canceled if they got tickets for that lan|  MEDIUM |-|-|#18|
+|  6.4 | Registered Users should be notified when a tournaments has been canceled if they got tickets for that lan|  MEDIUM |-|#18||
 |  6.5 | Tournaments can contain texts| HIGH  |#17|#17|
 |  6.6 | Tournaments can contain one image| HIGH  |#17|#17|
 |  6.7 | Tournaments can information about prizes| HIGH  |#17|#17|
-|  6.8 | Unregistered users can view upcoming tournaments| MEDIUM  |#54|
+|  6.8 | Unregistered users can view upcoming tournaments| MEDIUM  |#54|-|
 
 ### 7 Create/View Bookings/LAN
 
