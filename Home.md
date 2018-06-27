@@ -10,4 +10,4 @@ Welcome to the LAN1 wiki!
 
 [Requirements](https://github.com/lan1dev/meta/wiki/Requirements)
 
-[Use Cases](https://github.com/lan1dev/meta/wiki/Use Cases)
+[Use Cases](https://github.com/lan1dev/meta/wiki/Use-cases)
