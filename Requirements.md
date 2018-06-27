@@ -248,7 +248,7 @@ Table layout for bookings similar to:
 
 | #  | Description  | Prio |Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  16.1 | Printable version of each paid booking | VERY HIGH  |#48, #49||
+|  16.1 | Printable version of each paid booking | VERY HIGH  |#48, #49|-|
 
 ### 17 LAN-event Rules
 
@@ -270,10 +270,10 @@ Table layout for bookings similar to:
 
 | #  | Description|Prio|Mockup|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  19.1 | Follow us on Facebook link/box  |  LOW |#50, #51, #52||
-|  19.2 | Join us on Discord link  |  LOW |#50, #51, #52||
-|  19.3 | Multi-language Support - Swedish/English  |LOW   |#52||
-|  19.4 | Pop-up box, if the user uses an unsupported browser recommending him/her to change/update  |  HIGH |#57||
+|  19.1 | Follow us on Facebook link/box  |  LOW |#50, #51, #52|-|
+|  19.2 | Join us on Discord link  |  LOW |#50, #51, #52|-|
+|  19.3 | Multi-language Support - Swedish/English  |LOW   |#52|-|
+|  19.4 | Pop-up box, if the user uses an unsupported browser recommending him/her to change/update  |  HIGH |#57|-|
 
 ### 20 Feedback Process
 
@@ -286,9 +286,9 @@ Table layout for bookings similar to:
 
 | #  | Description  | Prio  |Mockup|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  21.1 | Regular Users should be able to contact admins by email  |  HIGH |#56||
-|  21.1 | Regular Users should be able to contact admins by facebook  |  HIGH |#56||
-|  21.1 | Regular Users should be able to contact admins by discord  |  HIGH |#56||
+|  21.1 | Regular Users should be able to contact admins by email  |  HIGH |#56|-|
+|  21.1 | Regular Users should be able to contact admins by facebook  |  HIGH |#56|-|
+|  21.1 | Regular Users should be able to contact admins by discord  |  HIGH |#56|-|
 
 ### 22 Analytics
 
@@ -320,26 +320,26 @@ Should be similar to [Dreamhack summer](https://dreamhack.com/summer) or [Birdie
 
 ### 24 Homepage
 
-| #  | Description  | Prio  |Mockups |Fullfilled|
-|---|---|---|---|---|
-|  24.1 | Menu should contain Hem/Home  | HIGH  |#50|
-|  24.2 | Menu should contain LAN-events   |  HIGH |#50|
-|  24.3 | Menu should contain Tournaments/Turneringar   | HIGH  |#50|
-|  24.4 | Menu should contain Kontakt/Contact Us   |  HIGH |#50|
-|  24.5 | Menu should contain Logga in/Login   |  HIGH |#50|
-|  24.6 | Menu should contain Registrera/Register   |  HIGH |#50|
-|  24.7 | Menu should contain Mina Biljetter/My Tickets for Registered Users   |  HIGH |#52|
-|  24.8 | Menu should contain Packlista/Packing list for Registered Users   |  HIGH |#52|
-|  24.9 | Menu should contain Profil/Profile for Registered Users   |  HIGH |#52|
-|  24.10 | Homepage should contain LAN-events section   |  HIGH |#53|
-|  24.11 | Homepage should contain Tournament section   |  HIGH |#54|
-|  24.12 | Homepage should contain Sponsors section   |  HIGH |#55|
-|  24.13 | Homepage should contain Contact us section   |  HIGH |#56|
-|  24.15 | When menu items are clicked, the site should scroll down to the correct section   |  HIGH |-|
-|  24.16 | Homepage should contain News section   |  HIGH |#69|
-|  24.17 | Homepage should contain News page   |  HIGH |#70|
-|  24.18 | Homepage should contain Tournament page   |  HIGH |#71|
-|  24.19 | Homepage should contain Tournament page   |  HIGH |#72|
+| #  | Description  | Prio  |Mockups |UC|Fullfilled|
+|---|---|---|---|---|---|
+|  24.1 | Menu should contain Hem/Home  | HIGH  |#50|-|
+|  24.2 | Menu should contain LAN-events   |  HIGH |#50|-|
+|  24.3 | Menu should contain Tournaments/Turneringar   | HIGH  |#50|-|
+|  24.4 | Menu should contain Kontakt/Contact Us   |  HIGH |#50|-|
+|  24.5 | Menu should contain Logga in/Login   |  HIGH |#50|-|
+|  24.6 | Menu should contain Registrera/Register   |  HIGH |#50|-|
+|  24.7 | Menu should contain Mina Biljetter/My Tickets for Registered Users   |  HIGH |#52|-|
+|  24.8 | Menu should contain Packlista/Packing list for Registered Users   |  HIGH |#52|-|
+|  24.9 | Menu should contain Profil/Profile for Registered Users   |  HIGH |#52|-|
+|  24.10 | Homepage should contain LAN-events section   |  HIGH |#53|-|
+|  24.11 | Homepage should contain Tournament section   |  HIGH |#54|-|
+|  24.12 | Homepage should contain Sponsors section   |  HIGH |#55|-|
+|  24.13 | Homepage should contain Contact us section   |  HIGH |#56|-|
+|  24.15 | When menu items are clicked, the site should scroll down to the correct section   |  HIGH |-|-|
+|  24.16 | Homepage should contain News section   |  HIGH |#69|-|
+|  24.17 | Homepage should contain News page   |  HIGH |#70|-|
+|  24.18 | Homepage should contain Tournament page   |  HIGH |#71|-|
+|  24.19 | Homepage should contain Tournament page   |  HIGH |#72|-|
 
 ### 25 Layout
 
