@@ -1,116 +1,115 @@
-# Att få hjälp?
+# To get help?
 
-Stöter man på mindre problem eller har frågor så bör det finnas någon på slack som kan besvara dem nästan när som helst eftersom vi är så många.
+If you encounter smaller problems or have any questions, there should be someone on slack who can answer it at any time since we are so many.
 
-Om man däremot stöter på ett större problem som kräver felsökning, eller bara rent av vill ha hjälp av en annan utvecklare för att man känner att man inte hinner med. Gör då enligt följande:
+However, if you encounter a larger problem which requires debugging, or if you want help from another developer because you feel like you dont have the time, in that case do the following:
 
-1. Pusha upp din feature branch (ex. feature/login) `git push origin feature/login`
-2. Skapa ett nytt issue där du beskriver vad du behöver hjälp med och vilken branch det gäller.
-3. Sätt label "help wanted"
+1.  Push your feature branch (ex. feature/login) `git push origin feature/login`
+2.  Create a new issue with a description of what you need help with and which branch it concerns.
+3.  Set the label to "Help Wanted"
 
 ![helpwanted](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/helpissue.png 'helpwanted')
 
 # Workflow
 
-### Kolla så du står i rätt branch
+### Make sure that you are in the correct branch
 
-Börja med att kolla så att du står i rätt branch (develop): `git branch`
+Start by checking if you are in the correct branch (develop): `git branch`
+If you aren't in the develop branch, make sure that you move to it: `git checkout develop`
 
-Om du inte redan står i develop flytta till den: `git checkout develop`
+### Fetch eventual changes
 
-### Hämta evenutella förändringar
+Start by making sure that there are no new changes remotely: `git pull`
 
-Börja med att kolla så att det inte ligger nya förändringar remote: `git pull`
+### Select an issue to work with
 
-### Välj ett issue
-
-Leta reda på ett issue som du skulle vilja jobba med. Var noga med att tilldela issuet till dig själv så att inte två personer råkar påbörja samma sak.
+Find an issue that you want to work with. Be sure to assign the issue to yourself so that two people don't unintentionally work on the same issue.
 
 ![assignissue](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/assignissue.png 'assignissue')
 
 ### Feture Branch
 
-Skapa en egen feature branch för det du tänkt arbeta med t.ex. `git checkout -b feature/login`
+Create a new feature branch for what you intend to work with, e.g. `git checkout -b feature/login`
 
-### Implementering
+### Implementation
 
-Arbeta med implementeringen och lägg kontunerligt in förändringar i git.
+Work with the implementation and continously add changes to git.
 
-* Visa vilka filer som förändrats: `git status`
-* Visa förändringar i en fil: `git diff enExempelFil.js`
-* Lägg till en specifik fil för nästa commit: `git add enExempelFil.js`
-* Lägg till alla förändringar i nästa commit: `git add .`
-* Tala om vad förändringarna gör: `git commit -m "Add login functionality"`
-* Tala om vad förändringarna gör - med summering: `git commit`
+- Show which files have changed: `git status`
+- Show changes for a specific file: `git diff enExempelFil.js`
+- Add a specific file in the next commit: `git add enExempelFil.js`
+- Add all changes in the next commit: `git add .`
+- Describe what the changes are: `git commit -m "Add login functionality"`
+- Describe what the changes are - with summary: `git commit`
 
-Är man intresserad av att lägga till specifika rader ur en fil till en commit så är det enklast att göra med ett GUI verktyg t.ex [GitKraken](https://www.gitkraken.com/)
+If you are interested in adding specific rows from a file to a commit, then it's easiest to do with a GUI tool, such as [GitKraken](https://www.gitkraken.com/)
 
-Försök skriva commit messages som är relevanta till förändringarna så det blir enkelt att hoppa tillbaka i historiken om det skulle behövas.
+Try to write commit messages that are relevant to the changes made, this makes easier to go back to an earlier commit if needed.
 
-Om du inte vet vad du ska skriva i dina commit messages, se erlang's [naming convention för commit messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+If you don't know what to write in your commit messages, see Erlang's [naming convention for commit messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages).
 
-### Tester
+### Testing
 
-När implementationen är klar, skriv då tester och sikta ca. 80% test coverage. Har du fullt upp med att lära dig en massa annat så kan du skippa tester, eller om du helt enkelt inte har tid för dem. Men se då till att lägga upp en issue i samband med din pull request att tester saknas.
+When the implementation is done, make sure to write tests and aim for approx. 80% test coverage. If you have your hands full with learning other stuff or if you just dont have the time to do them, then it's okay to skip them. But it's crucial that you create an issue with your pull request, mentioning that tests are missing.
 
 ![testcoverage](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/testcoverage.png 'testcoverage')
 
-### Stäng issues via commits
+### Close issues by committing
 
-Issues kan (om man vill) stängas via commits `git commit -m "Implement Login (close #1)"` där "close #1" talar om för GitHub att issue #1 ska stängas.
+Issues can (if you want) be closed by committing `git commit -m "Implement Login (close #1)"` where "close #1" tells GitHub that issue #1 shall be closed.
 
 ![closeissue](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/closeissue.png 'closeissue')
 
-Har man redan gjort sin sista commit och i efterhand insett att man borde ha stängt issue så kan man ändra den senaste commiten man skrev genom: `git commit --amend`
+If you've already made your last commit but realize that you should have closed the issue with it, Then you can correct this by changing the last commit: `git commit --amend`
 
-Att stänga issues via commits är att rekommendera, då det gör det enkelt att i efterhand spåra vilka kodförändringar som är relaterade till ett specifikt issue.
+Closing issues when committing is recommended, this makes it easier to track which code changes are related to the specific issue.
 
-### Hämta eventuella förändringar
+### Fetch eventual changes
 
-Hämta ner eventuella förändringar som skett i develop medans du arbetat i din branch.
+Fetch eventual changes that has occured in the main develop branch while you were working in your own branch.
 
 `git checkout develop`
 
 `git pull origin develop`
 
-### Synka in förändingar & Fixa merge conflicts
+### Sync changes and fix merge conflicts
 
-Synka in förändringarna i din branch och åtgärda eventuella merge conflicts.
+Sync changes into your branch and fix eventual merge conflicts.
 
 `git checkout feature/login`
 
 `git rebase develop`
 
-### Kör tester
+### Run tests
 
-Innan du pushar till GitHub kör då testerna först så att du är säker på att alla går igenom.
+Run the tests before you push to GitHub, this is to make sure that they all pass.
 
 ![runtests](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/runtests.png 'runtests')
 
 ### Pre-commit hook
 
-Innan commit så kör en pre-commit hook automatiskt som kollar förändringar mot prettier och eslint. Är det något som inte stämmer så kommer felmeddelande visas som måste åtgärdas innan man kan utföra en commit.
+A pre-commit hook will automatically run before a commit, which checks changes against Prettier and ESLint. An error will be shown if the code doesn't follow the rules and formatting of Prettier and ESLint, which needs to be fixed in order to perform the commit.
 
 ![precommit](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/precommit.png 'precommit')
 
-### Pusha feature branch
+### Push feature branch
 
-Pusha din feature branch till GitHub: `git push origin feature/login`
+Push your feature branch to GitHub: `git push origin feature/login`
 
 ### Pull Request
 
-Skapa en pull request
+Create a pull request
 
 ![pullrequest](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/pullreq.png 'pullrequest')
 
 ### Code Review
 
-Tilldela code review till en lead developer (Johan, Francis, Beppe. @GitHub = JohanG2012, Beppek, fmenkes) samt en utav de övriga utvecklarna så att alla får vara med på att ge code reviews.
+Assign a code review to a lead developer (Johan, Francis, Beppe. @GitHub = JohanG2012, Beppek, fmenkes) and also one of the other developers, to make sure that everyone gets a chance to participate in giving code reviews.
 
-När den är klar så kommer din branch antingen mergas in i develop. Eller så kan man få kommentarer och/eller frågor som kan behöva åtgärdas.
+When the code review is complete, it will either be merged in the develop branch or you might get comments and/or questions that needs to be addressed first.
 
 ![createpullrequest](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/workflow/createpullreq.png 'createpullrequest')
 
 ### Pipeline
 
-När koden mergas in i develop så kommer den passera genom en Continues Integration Pipeline som automatiskt kollar alla tester, linters etc. Sedan postas ett "success" eller ett "failure" meddelande i Slack från CI Boten. Så håll ett öga på Slack så att du ser att din build går igenom pipeline som den ska.
+When merging the code into the develop branch, it will pass through Continues Integration Pipeline which automatically checks all tests, linters etc. When cokplete, a "success" or "failure" message will be posted on Slack by the CI Bot. Therefore, keep an eye out on Slack to make sure that your build goes trough the pipeline.

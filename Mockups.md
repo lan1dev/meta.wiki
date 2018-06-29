@@ -16,7 +16,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/mockups/%233%20Regular%20User%20-%20Login.png)
 
-## #3.1 Reset Passoword
+## #3.1 Reset Password
 
 ![](https://raw.githubusercontent.com/wiki/lan1dev/meta/imgs/mockups/%233.1%20Reset%20Passoword.png)
 

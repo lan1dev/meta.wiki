@@ -1,8 +1,8 @@
-Förberedelser innan start.
+Preperations before start.
 
-# Guider och Dokumentationer
+# Guides and documentations
 
-## Ny på Frontend?
+## Are you new to Frontend?
 
 [CodeCademy - Introduction to JavaScript](https://www.codecademy.com/learn/introduction-to-javascript)
 
@@ -26,81 +26,81 @@ Förberedelser innan start.
 
 [Redux Selectors](https://hackernoon.com/selectors-in-redux-are-a-must-d6b0637c79b7)
 
-[Playground för React + CSS](https://github.com/lan1dev/Playground-React-CSS)
+[Playground for React + CSS](https://github.com/lan1dev/Playground-React-CSS)
 
-[Playground för React + Styled Components](https://github.com/lan1dev/Playground-React-Styled-Components)
+[Playground for React + Styled Components](https://github.com/lan1dev/Playground-React-Styled-Components)
 
-[Playground för React + Redux](https://github.com/lan1dev/Playground-React-Redux)
+[Playground for React + Redux](https://github.com/lan1dev/Playground-React-Redux)
 
-## Ny på Backend?
+## Are you new to Backend?
 
-[Snabbstart RESTful API design med NodeJS](https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09)
+[Snabbstart RESTful API design with NodeJS](https://hackernoon.com/restful-api-design-with-node-js-26ccf66eab09)
 
-[RESTful API med NodeJS på 10 minuter](https://www.codementor.io/olatundegaruba/nodejs-restful-apis-in-10-minutes-q0sgsfhbd)
+[RESTful API with NodeJS in 10 minutes](https://www.codementor.io/olatundegaruba/nodejs-restful-apis-in-10-minutes-q0sgsfhbd)
 
-## Ny på Testning?
+## Are you new to Testning?
 
-[Testa React Komponenter På Rätt Sätt](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
+[The Right Way to Test React Components](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
 
-[Snapshot tester](https://semaphoreci.com/community/tutorials/snapshot-testing-react-components-with-jest)
+[Snapshot Testing](https://semaphoreci.com/community/tutorials/snapshot-testing-react-components-with-jest)
 
 [Redux Testing](https://redux.js.org/recipes/writing-tests)
 
 ## General
 
-[Att skriva bra commit messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+[Writing good commit messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
 
 # Installation
 
 ## Editor
 
-Man får givetvis använda precis vilken editor man vill. Men vi rekommenderar att man antingen använder [Atom](https://atom.io/) eller [Visual Studio Code](https://code.visualstudio.com/) då det är dom två editors som de flesta har erfarenhet av, så är det enklare att få hjälp med att installera diverse plugins/extensions.
+You are free to use any editor of your choice. We do however recommend that you either use [Atom](https://atom.io/) or [Visual Studio Code](https://code.visualstudio.com/) because these are the editors that most of us has experience with, which makes it easier for us to help you with installation and setup of various extensions.
 
 ## Git
 
-Se till att ha ett sätt att arbeta med git på din dator. Antingen genom bash på Linux/Mac eller genom PowerShell, [Git Bash](https://gitforwindows.org/) eller [Ubuntu Bash on Windows](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) på Windows.
+Make sure that you can work with git from your computer. Either by bash on Linux/MacOS or by PowerShell, [Git Bash](https://gitforwindows.org/) or [Ubuntu Bash on Windows](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) on Windows.
 
 ## GitHub
 
-Vi använder [GitHub](https://github.com/) som remote repository host. Har du inte redan ett GitHub konto så är det dags att skaffa ett.
+We use [GitHub](https://github.com/) as remote repository host. You should therefore create a GitHub account if you don't already have one.
 
 ## Prettier
 
-Vi använder Prettier för automatisk kod formatering. Via pre-commit hooks förhindras all kod som inte följer prettiers formaterings regler från commitas till kodbasen.
+We use Prettier for automatic code formatting. Pre-commit hooks prevents any code that doesn't follow Prettier formatting rules from being committed to the codebase.
 
-Installera Prettier för din editor. Även rekomenderat att slå på (om inte redan på slaget) så att prettier automatiskt fixar allt varje gång filer sparas.
+Install Prettier for your editor. It is also recommended to enable the feature which automatically formats the code when the file is saved.
 
-[Prettier för Atom](https://github.com/prettier/prettier-atom)
+[Prettier for Atom](https://github.com/prettier/prettier-atom)
 
-[Prettier för Visual Studio Code](https://github.com/madskristensen/JavaScriptPrettier)
+[Prettier for Visual Studio Code](https://github.com/madskristensen/JavaScriptPrettier)
 
 ## ESLint
 
-Vi använder oss av AirBnB's styleguide (via ESLint) för [JavaScript](https://github.com/airbnb/javascript) och [React](https://github.com/airbnb/javascript/tree/master/react). Via pre-commit hooks förhindras all kod som inte följer AirBnB's styleguide från att commitas in i kodbasen. Installera stöd för ESLint i din editor så att du får felmeddelande direkt om något inte stämmer mot deras styleguide. Även rekomenderat att slå på (om inte redan på slaget) så att ESLint automatiskt fixar de fel den kan varje gång filer sparas.
+The styleguide we use is AirBnB in ESLint for [JavaScript](https://github.com/airbnb/javascript) and [React](https://github.com/airbnb/javascript/tree/master/react). Pre-commit hooks prevents any code that doesn't follow the AirBnB styleguide from being committed to the codebase. You should therefore install ESLint for your editor, that way you will get error messages immediately if the code doesn't match the styleguide. It is also recommended to enable the feature for ESLint which automatically attempts to correct errors when the file is saved.
 
-[ESLint för Atom](https://atom.io/packages/linter-eslint)
+[ESLint for Atom](https://atom.io/packages/linter-eslint)
 
-[ESLint för Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+[ESLint for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
 ## Docker
 
-Vi använder docker för lokal utvecklingsmiljö samt produktion- och staging- miljö. Ska du jobba med backend så behöver du därför docker installerat på din dator. Ska du jobba med frontend så behöver du inte nödvändigvis ha docker installerat, men kan va bra att ha endå så att du kan jobba mot backend lokalt. Men har du problem med att få det att fungera så gör det inte så mycket och du kan jobba direkt mot staging istället. Så lägg inte för mycket tid på det.
+We use docker for our local development environment as well as production and staging environment. You need docker installed on your computer if you are going to do backend work. If you work with frontend then you don't need to have it installed, but it can be a good idea to have it if you want to work with backend locally. However, it doesn't matter that much if you have trouble getting it to work, instead you can work work with staging instead. So don't spend too much time on it.
 
-[Docker för Mac](https://docs.docker.com/docker-for-mac/)
+[Docker for Mac](https://docs.docker.com/docker-for-mac/)
 
-[Docker för Ubuntu](https://www.docker.com/docker-ubuntu)
+[Docker for Ubuntu](https://www.docker.com/docker-ubuntu)
 
-[Docker för Windows 10](https://docs.docker.com/docker-for-windows/install/)
+[Docker for Windows 10](https://docs.docker.com/docker-for-windows/install/)
 
-[Docker för Windows 7](https://docs.docker.com/toolbox/toolbox_install_windows/)
+[Docker for Windows 7](https://docs.docker.com/toolbox/toolbox_install_windows/)
 
 ## NodeJS
 
-NodeJS/NPM används för hela projektet. Installera [NodeJS](https://nodejs.org/en/download/) om du inte redan har det installerat.
+NodeJS(NPM is used for the whole project. Therefore, you should get [NodeJS](https://nodejs.org/en/download/) it if you don't already have it installed.
 
 ## DevTools
 
-React & Redux DevTools är två extensions till Chrome som kan vara väldigt användbara vid felsökning av komponenter och state.
+React & Redux DevTools are two extensions for Chrome which can be very useful when debugging components and state.
 
 [React DevTools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
 

@@ -2,7 +2,7 @@ Welcome to the LAN1 wiki!
 
 # Content
 
-[Förberedelser](https://github.com/lan1dev/meta/wiki/F%C3%B6rberedelser)
+[Preperations](https://github.com/lan1dev/meta/wiki/F%C3%B6rberedelser)
 
 [WorkFlow](https://github.com/lan1dev/meta/wiki/WorkFlow)
 
