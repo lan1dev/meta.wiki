@@ -13,3 +13,5 @@ Welcome to the LAN1 wiki!
 [Use Cases](https://github.com/lan1dev/meta/wiki/Use-cases)
 
 [Mockups](https://github.com/lan1dev/meta/wiki/Mockups)
+
+[Front-end Style Guide](https://github.com/lan1dev/meta/wiki/Style-Guide---Front-end)
