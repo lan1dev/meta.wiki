@@ -7,7 +7,7 @@ Prettier / ESLint should take care of most things :tada:
 
 * state - Redux / Re-ducks lives here...
 * views - React lives here...
-    - _tests_ - tests live here
+    - ___tests___ - tests live here
     - common - Re-usable components live here. such as Button, Input, Text, FlexBox etc
     - components - Not-so-re-usable components live here. Such as Header, Sidebar
     - constants - constant files live here
