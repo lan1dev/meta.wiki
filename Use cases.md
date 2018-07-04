@@ -57,7 +57,7 @@
 |Actors| Regular user|
 |Pre condition| Regular User is on the Login page|
 |Flow of Events| 1. Regular User enters an email and a password<br> 2. Regular User clicks on login<br> 3. System checks the provided information against the database with success|
-|Alternative Flow|3a password is incorrect, System informs Regular user that password or email is incorrect<br> 3b password is incorrect, System informs Regular user that password or email is incorrect|
+|Alternative Flow|3a password is incorrect, System informs Regular user that password or email is incorrect<br> 3b. email is incorrect, System informs Regular user that password or email is incorrect|
 |Post condition| Regular User is now signed in|
 
 ## #7 Reset Password
