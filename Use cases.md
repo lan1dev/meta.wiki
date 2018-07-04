@@ -357,7 +357,7 @@
 |---|---|
 |Actors| Registered Users|
 |Pre condition| Registered Users is on the Profile Page|
-|Flow of Events| 1. Registered Users hovers over the profile picture <br> 2. Registered Users click on change picture <br> 3. Registered Users uploads a picturer <br> 4. System updates the profile picture|
+|Flow of Events| 1. Registered Users hovers over the profile picture <br> 2. Registered Users click on change picture <br> 3. Registered Users uploads a picture <br> 4. System updates the profile picture|
 |Alternative Flow|-|
 |Post condition| Profile Picture is updated|
 
