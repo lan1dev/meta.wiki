@@ -67,7 +67,7 @@
 |Actors| Regular user|
 |Pre condition| Regular User is on the Login page|
 |Flow of Events| 1. Regular User clicks on forgot password<br> 2. Regular User enters his email adress and click on reset<br> 3. System sends a reset email to the provided email <br> 4. Regular User clicks on the link in the email <br> 5. Regular Users enters a new password and clicks save<br> 6. System updates the password in the database|
-|Alternative Flow|3a. System informs Regular User that a Registered User with provided does not exist <br> 4a. Regular User never clicks on the link and it becomes inactive after 24hrs<br> 6a. The password is not secure enough and the System informs Regular User about it. <br> 6b. Provided passwords does not match, and System informs Regular User about it |
+|Alternative Flow|3a. System informs Regular User that a Registered User with provided email does not exist <br> 4a. Regular User never clicks on the link and it becomes inactive after 24hrs<br> 6a. The password is not secure enough and the System informs Regular User about it. <br> 6b. Provided passwords does not match, and System informs Regular User about it |
 |Post condition| Password is updated|
 
 ## #8 Admin Register/Login with Google+
@@ -96,8 +96,8 @@
 |---|---|
 |Actors| Admin|
 |Pre condition| Admin is on the News page in Admin Dashboard|
-|Flow of Events| 1. Admin clicks on Create News button <br> 2. Admins fills in a Title and some content <br> 3. Admin clicks save button<br> 4. System stores the news in the database|
-|Alternative Flow|2a. Admins fills in a Title and some content and check the checkbox to share to Facebook<br> 4.a System stores the news in the database and shares it to Facebook|
+|Flow of Events| 1. Admin clicks on Create News button <br> 2. Admin fills in a Title and some content <br> 3. Admin clicks save button<br> 4. System stores the news in the database|
+|Alternative Flow|2a. Admins fills in a Title and some content and check the checkbox to share to Facebook<br> 3a. Title or Content is missing, the System informas the Admin about it <br> 4a System stores the news in the database and shares it to Facebook|
 |Post condition| News is created|
 
 
@@ -117,7 +117,7 @@
 |---|---|
 |Actors| Admin|
 |Pre condition| Admin is in Admin Dashboard|
-|Flow of Events| 1. Admin clicks on news in the sidebar <br> 2. System gets all news from the database <br> 3. A list of all news are displayed<br> 4. System removes the news from the database|
+|Flow of Events| 1. Admin clicks on news in the sidebar <br> 2. System gets all news from the database <br> 3. A list of all news are displayed|
 |Alternative Flow|-|
 |Post condition| News is shown|
 
@@ -193,7 +193,7 @@
 |Pre condition| Admin is on the Tournament page in Admin Dashboard|
 |Flow of Events| 1. Admin clicks on the edit button for a specific Tournament <br> 2. Admins makes some updates to the Tournament <br> 3. Admin clicks save<br> 4. System updates the Tournament in the database|
 |Alternative Flow|-|
-|Post condition| Table Layout is updated|
+|Post condition| Tournament is updated|
 
 
 ## #20 Create LAN
