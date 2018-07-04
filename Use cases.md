@@ -16,8 +16,8 @@
 |---|---|
 |Actors| Regular user|
 |Pre condition| Regular User is on the Register page|
-|Flow of Events| 1. Regular User clicks on the Google+ button<br> 2. Regular chooses Google+ account to use<br> 3. System is given an Authorization Code from Google+|
-|Alternative Flow|2a. Regular User abort the authentication, and System informs Regular User that he did so<br>3a. Something goes wrong with the authentication, system tells the user to try again)|
+|Flow of Events| 1. Regular User clicks on the Google+ button<br> 2. Regular grant access<br> 3. Regular chooses Google+ account to use<br> 4. System is given an Authorization Code from Google+|
+|Alternative Flow|3a. Regular User abort the authentication, and System informs Regular User that he did so<br>4a. Something goes wrong with the authentication, system tells the user to try again)|
 |Post condition| Regular User is now registered and signed in|
 
 ## #3 Register with Facebook
