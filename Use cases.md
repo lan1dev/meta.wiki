@@ -372,7 +372,7 @@
 |Post condition| Ticket Displayed|
 
 
-## #37 Change Logo image
+## #37 Get Analytics
 
 |||
 |---|---|
@@ -431,7 +431,7 @@
 |---|---|
 |Actors| Admin|
 |Pre condition| Admin is on the LAN Rules page in Admin Dashboard|
-|Flow of Events| 1. Admin clicks on Create LAN Rules button <br> 2. Admins fills in a name and some content <br> 3. Admin clicks save button<br> 4. System stores the LAN Rules in the database|
+|Flow of Events| 1. Admin clicks on Create LAN Rules button <br> 2. Admins fills in a name and some rules <br> 3. Admin clicks save button<br> 4. System stores the LAN Rules in the database|
 |Alternative Flow||
 |Post condition| LAN Rules is created|
 
