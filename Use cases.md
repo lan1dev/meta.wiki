@@ -46,7 +46,7 @@
 |---|---|
 |Actors| Regular user|
 |Pre condition| Regular User is on the Login page|
-|Flow of Events| 1. Regular User clicks on the Google+ button<br> 2. Regular grant access<br> 3. System is given an Authorization Code from Google+|
+|Flow of Events| 1. Regular User clicks on the Google+ button<br> 2. Regular user grant access<br> 3. System is given an Authorization Code from Google+|
 |Alternative Flow|2a. Regular User abort the authentication, and is informed that he did so<br>3a. Something goes wrong with the authentication, system tells the user to try again)|
 |Post condition| Regular User is now signed in|
 
