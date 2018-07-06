@@ -224,10 +224,10 @@ Table layout for bookings similar to:
 |  13.1 | Option to export all data stored about the Registered User | VERY HIGH  |#60|#34|
 |  13.2 | Register users can add profile picture | LOW  |#60|#35|
 |  13.3 | Gamification, gain rank the more LAN-events you attend | LOW  |#60|-|
-|  13.4 | Contains a guest books which other users can write in | VERY LOW  |#60|-|
-|  13.5 | Contains a bio where users can write something short about themself | VERY LOW  |#60|-|
-|  13.6 | Search function which allows you to find other users | VERY LOW  |#60|-|
-|  13.7 | Settings which allows the user to set which information should be publicly available | VERY LOW  |-|
+|  13.4 | Contains a guest books which other users can write in | VERY LOW  |#60|#50|
+|  13.5 | Contains a bio where users can write something short about themself | VERY LOW  |#60|#51|
+|  13.6 | Search function which allows you to find other users | VERY LOW  |#60|#52|
+|  13.7 | Settings which allows the user to set which information should be publicly available | VERY LOW  |#53|
 
 ### 14 Admin Dashboard - QR Scanner
 
@@ -248,7 +248,7 @@ Table layout for bookings similar to:
 
 | #  | Description  | Prio |Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
-|  16.1 | Printable version of each paid booking | VERY HIGH  |#48, #49|-|
+|  16.1 | Printable version of each paid booking | VERY HIGH  |#48, #49|#49|
 
 ### 17 LAN-event Rules
 
@@ -272,8 +272,8 @@ Table layout for bookings similar to:
 |---|---|---|---|---|---|
 |  19.1 | Follow us on Facebook link/box  |  LOW |#50, #51, #52|-|
 |  19.2 | Join us on Discord link  |  LOW |#50, #51, #52|-|
-|  19.3 | Multi-language Support - Swedish/English  |LOW   |#52|-|
-|  19.4 | Pop-up box, if the user uses an unsupported browser recommending him/her to change/update  |  HIGH |#57|-|
+|  19.3 | Multi-language Support - Swedish/English  |LOW   |#52|#54|
+|  19.4 | Pop-up box, if the user uses an unsupported browser recommending him/her to change/update  |  HIGH |#57|#55|
 
 ### 20 Feedback Process
 
@@ -352,3 +352,56 @@ Should be similar to [Dreamhack summer](https://dreamhack.com/summer) or [Birdie
 | #  | Description  | Prio  |Mockups|UC|Fullfilled|
 |---|---|---|---|---|---|
 |  26.1 | Should be visually appealing  | HIGH  |-|-|
+
+### 27 Views
+| #  | Description  | Prio  |Mockups|UC|Fullfilled|
+|---|---|---|---|---|---|
+|  27.1 | User Register |VERY HIGH|#1|-|X|
+|  27.2 | Confirmation Email sent |VERY HIGH|#1.1|-|-|
+|  27.3 | Account Activated |VERY HIGH|#2|--|X|
+|  27.4 | User Login |VERY HIGH|#3|-|X|
+|  27.5 | Reset Password |VERY HIGH|#3.1|--||
+|  27.6 | Enter new Password |VERY HIGH|#3.2|-||
+|  27.7 | Admin Login |VERY HIGH|#5|-||
+|  27.8 | Admin Register |VERY HIGH|#4|--||
+|  27.9 | Dashboard Home |VERY HIGH|#6|-|X|
+|  27.10 | Dashboard News |HIGH|#7|--||
+|  27.11 | Create News |HIGH|#8|-||
+|  27.12 | Table Layouts |HIGH|#11|--||
+|  27.13 | Create Table Layout |HIGH|#13|-||
+|  27.14 | Dashboard Tournaments |HIGH|#15|--||
+|  27.15 | Create Tournament |HIGH|#17|-||
+|  27.16 | Dashboard LAN Events |HIGH|#19|-||
+|  27.17 | Create LAN Event |HIGH|#20|-||
+|  27.18 | Bookings Contact Information | VERY HIGH|#23|-||
+|  27.19 | Bookings Other Information | VERY HIGH|#26|-||
+|  27.20 | Bookings Rules & Agreement | VERY HIGH|#27|-||
+|  27.21 | Bookings Payment | VERY HIGH|#29|-||
+|  27.22 | Bookings Payment Successful | VERY HIGH|#30|-||
+|  27.23 | Bookings Table Layout | HIGH|#31|-||
+|  27.24 | Bookings Tournament | HIGH|#32|-||
+|  27.25 | Dashboard Sponsors | LOW|#33|--||
+|  27.26 | Dashboard Settings | LOW|#35|--||
+|  27.27 | Dashboard QR Scanner | VERY HIGH |#36|-||
+|  27.28 | Dashboard LAN-Rules | VERY HIGH|#37|-||
+|  27.29 | Create LAN-Rule | VERY HIGH|#40|-||
+|  27.30 | Dashboard Tickets | LOW|#42|-||
+|  27.31 | Create Ticket | LOW|#44|-||
+|  27.32 | Dashboard User Search | HIGH|#46|-||
+|  27.33 | Dashboard Recepies/Invoices | VERY HIGH|#48|-||
+|  27.34 | Showd Recepies/Invoices | VERY HIGH|#49|-||
+|  27.35 | Homepage Header | VERY HIGH|#50|--||
+|  27.36 | Homepage LAN | VERY HIGH|#53|--||
+|  27.37 | Homepage Tournaments | VERY HIGH|#54|--||
+|  27.38 | Homepage Sponsors | VERY HIGH|#55|--||
+|  27.39 | Homepage Contact | VERY HIGH|#56|--||
+|  27.40 | Homepage Cookies | VERY HIGH|#57|-||
+|  27.41 | Homepage News | VERY HIGH|#69|-||
+|  27.42 | Homepage Show News | VERY HIGH|#70|-||
+|  27.43 | Dashboard Analytics | VERY LOW|#58|-||
+|  27.44 | Dashboard Feedback | VERY LOW|#59|-||
+|  27.45 | Profile Page Tickets | VERY HIGH|#61|-||
+|  27.46 | Profile Page | VERY HIGH|#60|-||
+|  27.47 | Profile Page Packing list | VERY HIGH|#63|-||
+|  27.48 | LAN-Pages | VERY HIGH|#70|-||
+|  27.49 | Tournament Page | VERY HIGH|#71|-||

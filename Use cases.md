@@ -171,7 +171,7 @@
 |Actors| Admin|
 |Pre condition| Admin is on the Tournament page in Admin Dashboard|
 |Flow of Events| 1. Admin fills in a name, date, description for the tournament and uploads a image <br> 2. Admin clicks save button <br> 3. System stores the tournament in the database|
-|Alternative Flow|1a. Admin fills in a  date, description for the tournament and uploads a image <br> 1a. Admin fills in a name, description for the tournament and uploads a image <br> 3a. System informs Admin that name is missing <br> 3b. System informs Admin that date is missing|
+|Alternative Flow|1a. Admin fills in a  date, description for the tournament and uploads a image <br> 1b. Admin fills in a name, description for the tournament and uploads a image <br> 1c. Admin fills in a name, data for the tournament and uploads a image <br> 3a. System informs Admin that name is missing <br> 3b. System informs Admin that date is missing<br> 3c. System informs Admin that description is missing|
 |Post condition| Tournament is created|
 
 ## #18 Cancel Tournament
@@ -203,7 +203,7 @@
 |Actors| Admin|
 |Pre condition| Admin is on the LAN page in Admin Dashboard|
 |Flow of Events| 1. Admin clicks on the create LAN button <br> 2. Admin fills in a name, date, description, GPS cordinates, vacancies for the LAN and uploads a image, chooses a ticket type and rules and adds a few tournaments <br> 3. Admin clicks save button <br> 4. System stores the LAN in the database<br> 5. System sends out push notifcation that a new LAN has been created|
-|Alternative Flow|2a. Admin forgets to fill in a name, date, description or vacancies, ticket type or rules <br> 3a. System informs Admin about the missing fields |
+|Alternative Flow|2a. Admin forgets to fill in a name, vacancies, date, location, ticket type, description or to add tournaments <br> 3a. System informs Admin about the missing fields |
 |Post condition| LAN is created|
 
 ## #21 Cancel LAN
@@ -495,3 +495,73 @@
 |Flow of Events| 1. Admin clicks on "remove"-button <br> 2. System removes the user from the database |
 |Alternative Flow|-|
 |Post condition| Regular user is now removed|
+
+## #49 View Printable Receipts
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on Receipts page|
+|Flow of Events| 1. Admin clicks on a Receipts <br> 2. System displays the Receipt <br> 3. Admin prints the page |
+|Alternative Flow|-|
+|Post condition| Receipt is printed|
+
+## #50 Write in Guestbook
+
+|||
+|---|---|
+|Actors| Registered User|
+|Pre condition| Register User is on another Users Profile page|
+|Flow of Events| 1. Registered Users clicks on "Guestbook"-button <br> 2. System displays the Guestbook <br> 3. Registered User writes something in the guestbook and clicks "Submit"-button |
+|Alternative Flow|-|
+|Post condition| Registered User has writtens something in the Guestbook|
+
+## #51 User adds Bio
+
+|||
+|---|---|
+|Actors| Registered User|
+|Pre condition| Register User is his Profile page|
+|Flow of Events| 1. Registered Users clicks on "Add bio"-button <br> 2. System displays a popup <br> 3. Registered User enters a bio and clicks "Submit"-button |
+|Alternative Flow|-|
+|Post condition| User Bio Added|
+
+## #52 User Search
+
+|||
+|---|---|
+|Actors| Registered User|
+|Pre condition| Register User on the Search Page|
+|Flow of Events| 1. Registered Users enters a user to search for en clicks "Search"-button <br> 2. System displays matched users |
+|Alternative Flow|2b. "No users found"-message displayed|
+|Post condition| List of matched users displayed|
+
+## #53 User Privacy Settings
+
+|||
+|---|---|
+|Actors| Registered User|
+|Pre condition| Register User on the Settings Page|
+|Flow of Events| 1. User sets which information should be visable to other Users <br> 2. System update settings |
+|Alternative Flow| - |
+|Post condition| Settings Updated|
+
+## #54 Change Language
+
+|||
+|---|---|
+|Actors| Registered User|
+|Pre condition| Register User is logged in|
+|Flow of Events| 1. Registered User clicks on the User Menu <br> 2. Registered User uses the dropdown to change Language <br> 3. System changes the language |
+|Alternative Flow| - |
+|Post condition| Language Changed|
+
+## #55 Change Language
+
+|||
+|---|---|
+|Actors| Regular User|
+|Pre condition| Regular User has entered the application with IE 6|
+|Flow of Events| 1. System detects that the Regular User use a browser which isn't supported <br> 2. System displays a popup. Telling the user that the browser isn't supported. Recommending it do upgrade it.|
+|Alternative Flow| - |
+|Post condition| Browser not supported popup displayed|
