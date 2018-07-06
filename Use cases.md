@@ -269,24 +269,53 @@
 |Alternative Flow|2a Registered User is underage so he also fills in guardians email and phone number<br> 2b Registerd User already has all the information in his profile so the fields are pre-filled <br> 2c. Registerd User already has alla the information in his profile so the fields are pre-filled but the user choose to update them, so the profile is updated as well<br> 2d. Registerd User is under the age of 13 and is denied buying a ticket<br> 2e The user enter a email which he has not confirmed yet, so he has to confirm it first<br> 6a Registerd User does not check the checkboxes so the next button is disabled <br> 6b. Registerd User clicks the rules link and are displayed the rules for the LAN<br> 8a. Registerd User choose to pay by VISA/Mastercard<br> 9a. Registerd Users payment fails and is redirected to a payment failure page|
 |Post condition| Booking is done|
 
-
-## #27 Packing List
+## #27.1 Packing List - View
 
 |||
 |---|---|
 |Actors| Registered Users|
 |Pre condition| Registered Users is on the Profile Page|
-|Flow of Events| 1. Registered Users clicks on "Packinglists" in the Sidebar<br> 2. System displays all the packinglists in the database <br> 3. Registered Users clicks on "view"-link for a specific packinglist<br> 4. System displays the default recommended items <br> 5. Registered Users think one item is not needed to pack and clicks on the "remove"-link<br> 6. System removes the item from the list<br> 7. Registered Users comes up with a few new things to pack, and click on "Add Item"-button<br> 8. System displays a popup <br> 9. User adds a name for the item and clicks the "add"-button<br> 10. Registered Users start to pack his things and checks the checkboxes one by one|
+|Flow of Events| 1. Registered Users clicks on "Packinglists" in the Sidebar<br> 2. System displays all the packinglists in the database <br> 3. Registered Users clicks on "view"-link for a specific packinglist<br> 4. System displays the default recommended items|
 |Alternative Flow|-|
-|Post condition| Packinglist is Updated|
+|Post condition| Packinglist is displayed|
 
-## #28 Manage Packinglist
+## #27.2 Packing List - Remove
+
+|||
+|---|---|
+|Actors| Registered Users|
+|Pre condition| Registered Users is viewing a specific packing list|
+|Flow of Events| 1. Registered Users clicks on the "remove"-link<br> 2. System removes the item from the list|
+|Alternative Flow|-|
+|Post condition| Packinglist item is removed|
+
+## #27.3 Packing List - Add
+
+|||
+|---|---|
+|Actors| Registered Users|
+|Pre condition| Registered Users is viewing a specific packing list|
+|Flow of Events| 1. Registered Users clicks on "Add Item"-button<br> 2. System displays a popup <br> 3. User adds a name for the item and clicks the "add"-button<br> 3. System adds the item to the list|
+|Alternative Flow|-|
+|Post condition| Item is added|
+
+## #28.1 Manage Packinglist - Add
 
 |||
 |---|---|
 |Actors| Admin|
 |Pre condition| Admin is on the Packinglist page in Admin Dashboard|
-|Flow of Events| 1. Admin clicks on the "Add item"-button <br> 2. System displays a popup <br> 3. Admin enters a name for the item and clicks "Add"-Button <br> 4. Admin clicks the "Remove"-link for another item <br> 5. System removes the item from the list<br> |
+|Flow of Events| 1. Admin clicks on the "Add item"-button <br> 2. System displays a popup <br> 3. Admin enters a name for the item and clicks "Add"-Button <br> 4. System adds the item to the list|
+|Alternative Flow|-|
+|Post condition| Packinglist is updated|
+
+## #28.2 Manage Packinglist - Remove
+
+|||
+|---|---|
+|Actors| Admin|
+|Pre condition| Admin is on the Packinglist page in Admin Dashboard|
+|Flow of Events| 1.  Admin clicks the "Remove"-link for a specific item <br> 2. System removes the item from the list |
 |Alternative Flow|-|
 |Post condition| Packinglist is updated|
 
@@ -298,7 +327,7 @@
 |Pre condition| Registered Users is on the Profile Page|
 |Flow of Events| 1. Registered Users clicks on "Tickets" in the Sidebar<br> 2. System displays all the Tickets the Registered Users  has bought <br> 3. Registered Users clicks on "view"-link for a specific Ticket<br> 4. System displays a QR code, Google Maps and information about which table tha ticket is for|
 |Alternative Flow|-|
-|Post condition| Packinglist is Updated|
+|Post condition| Ticket is viewed|
 
 ## #30 Refund
 
