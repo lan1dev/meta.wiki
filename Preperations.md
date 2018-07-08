@@ -82,6 +82,22 @@ The styleguide we use is AirBnB in ESLint for [JavaScript](https://github.com/ai
 
 [ESLint for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
+## VS Code Fix on save
+
+On the right side, add these settings.
+
+`File -> Preferences -> Settings`
+
+```
+"editor.formatOnSave": false,
+ // Enable per-language
+"[javascript]": {
+  "editor.formatOnSave": true
+},
+"files.autoSave": "afterDelay"
+"eslint.autoFixOnSave": true,
+```
+
 ## Stylelint
 
 For styles i.e Styled Components in our case. We use Stylelint. Pre-commit hooks prevents any code that doesn't follow the our stylelint config from being committed to the codebase. You should therefore install Stylelint for your editor, that way you will get error messages immediately if the code doesn't match the styleguide. It is also recommended to enable the feature for Stylelint which automatically attempts to correct errors when the file is saved.
