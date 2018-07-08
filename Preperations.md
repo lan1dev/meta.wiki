@@ -46,6 +46,8 @@ Preperations before start.
 
 [Redux Testing](https://redux.js.org/recipes/writing-tests)
 
+[API Testing](http://www.albertgao.xyz/2017/05/24/how-to-test-expressjs-with-jest-and-supertest/)
+
 ## General
 
 [Writing good commit messages](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
